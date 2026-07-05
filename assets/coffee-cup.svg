@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" width="600" height="700">
+  <defs>
+    <linearGradient id="cupGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d97706" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#b45309" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="steamGrad" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#d97706" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#d97706" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="shadowGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d97706" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#0d0a08" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cupBody">
+      <rect x="0" y="0" width="600" height="700"/>
+    </clipPath>
+  </defs>
+
+  <!-- Background -->
+  <rect width="600" height="700" fill="#0d0a08"/>
+
+  <!-- Subtle ambient glow -->
+  <ellipse cx="300" cy="380" rx="220" ry="250" fill="url(#cupGrad)"/>
+
+  <!-- Shadow under cup -->
+  <ellipse cx="300" cy="580" rx="160" ry="30" fill="url(#shadowGrad)"/>
+
+  <!-- Saucer -->
+  <ellipse cx="300" cy="560" rx="150" ry="22" fill="none" stroke="#d97706" stroke-width="1.5" stroke-opacity="0.3"/>
+  <ellipse cx="300" cy="556" rx="130" ry="16" fill="none" stroke="#d97706" stroke-width="1" stroke-opacity="0.2"/>
+  <ellipse cx="300" cy="553" rx="90" ry="10" fill="none" stroke="#d97706" stroke-width="1" stroke-opacity="0.15"/>
+
+  <!-- Cup body -->
+  <path d="M170,330 L190,530 Q190,555 215,555 L385,555 Q410,555 410,530 L430,330"
+        fill="none" stroke="#f5f0e8" stroke-width="2" stroke-opacity="0.9"/>
+
+  <!-- Cup inner rim -->
+  <ellipse cx="300" cy="330" rx="130" ry="20" fill="none" stroke="#f5f0e8" stroke-width="2" stroke-opacity="0.9"/>
+
+  <!-- Coffee surface -->
+  <ellipse cx="300" cy="335" rx="122" ry="16" fill="#d97706" fill-opacity="0.15"/>
+  <ellipse cx="300" cy="335" rx="122" ry="16" fill="none" stroke="#d97706" stroke-width="1.5" stroke-opacity="0.4"/>
+
+  <!-- Coffee surface inner circle -->
+  <ellipse cx="300" cy="335" rx="80" ry="10" fill="none" stroke="#d97706" stroke-width="0.8" stroke-opacity="0.2"/>
+
+  <!-- Handle -->
+  <path d="M430,370 Q510,380 510,440 Q510,500 430,510"
+        fill="none" stroke="#f5f0e8" stroke-width="2.5" stroke-opacity="0.8"/>
+  <path d="M425,390 Q490,400 490,440 Q490,480 425,495"
+        fill="none" stroke="#f5f0e8" stroke-width="1.2" stroke-opacity="0.3"/>
+
+  <!-- Decorative line on cup -->
+  <path d="M195,400 L405,400" stroke="#d97706" stroke-width="1" stroke-opacity="0.3"/>
+  <path d="M200,415 L400,415" stroke="#d97706" stroke-width="1" stroke-opacity="0.2"/>
+  <path d="M205,430 L395,430" stroke="#d97706" stroke-width="0.5" stroke-opacity="0.15"/>
+
+  <!-- Small decorative diamond on cup -->
+  <polygon points="300,440 308,450 300,460 292,450" fill="none" stroke="#d97706" stroke-width="1.2" stroke-opacity="0.5"/>
+
+  <!-- Steam lines -->
+  <path d="M250,310 Q245,280 255,250 Q265,220 255,190"
+        fill="none" stroke="url(#steamGrad)" stroke-width="2" stroke-linecap="round"/>
+  <path d="M300,305 Q295,270 305,240 Q315,210 305,175"
+        fill="none" stroke="url(#steamGrad)" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M350,310 Q345,285 355,260 Q365,235 355,205"
+        fill="none" stroke="url(#steamGrad)" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Small steam dots -->
+  <circle cx="262" cy="185" r="1.5" fill="#d97706" fill-opacity="0.3"/>
+  <circle cx="312" cy="170" r="2" fill="#d97706" fill-opacity="0.25"/>
+  <circle cx="348" cy="200" r="1" fill="#d97706" fill-opacity="0.2"/>
+  <circle cx="290" cy="195" r="1.2" fill="#d97706" fill-opacity="0.15"/>
+
+  <!-- Bottom rim of cup -->
+  <path d="M192,545 Q192,555 215,555 L385,555 Q408,555 408,545"
+        fill="none" stroke="#f5f0e8" stroke-width="1.5" stroke-opacity="0.6"/>
+</svg>

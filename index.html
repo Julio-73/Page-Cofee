@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="es" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Cafe — Cafetería artesanal. Café de especialidad, tostado propio y experiências únicas en cada taza." />
+  <meta name="theme-color" content="#0d0a08" />
+
+  <title>Cafe — Cafetería Artesanal</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="preload" as="style" href="css/styles.css" />
+  <link rel="stylesheet" href="css/styles.css" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="css/styles.css" /></noscript>
+  <style>
+    *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+    body{font-family:Inter,-apple-system,BlinkMacSystemFont,sans-serif;font-size:1rem;line-height:1.65;color:#f5f0e8;background:#0d0a08;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+    .hero{position:relative;min-height:100dvh;display:flex;align-items:center;overflow:hidden;padding-top:72px}
+    .hero-bg{position:absolute;inset:0;z-index:-2;overflow:hidden}
+    .header{position:fixed;top:0;left:0;right:0;z-index:100;padding:0 24px;height:72px;display:flex;align-items:center}
+    .nav{display:flex;align-items:center;justify-content:space-between;width:100%;max-width:1200px;margin:0 auto}
+    .hero-content{text-align:center;max-width:800px;margin:0 auto;position:relative;z-index:1}
+    .container{width:100%;max-width:1200px;margin:0 auto;padding:0 24px}
+    #preloader{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;background:#0d0a08}
+    .noise{position:fixed;inset:0;z-index:-1;opacity:.03;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E")}
+  </style>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>" />
+</head>
+<body>
+
+  <div id="preloader" role="status" aria-label="Cargando">
+    <div class="preloader-content">
+      <div class="preloader-cup">
+        <span class="preloader-steam"></span>
+        <span class="preloader-steam"></span>
+        <span class="preloader-steam"></span>
+      </div>
+      <p class="preloader-text">Sirviendo tu café...</p>
+    </div>
+  </div>
+
+  <div class="noise"></div>
+
+  <div id="cursorDot" class="cursor-dot" aria-hidden="true"></div>
+  <div id="cursorRing" class="cursor-ring" aria-hidden="true"></div>
+
+  <header class="header" role="banner">
+    <nav class="nav container" role="navigation" aria-label="Navegación principal">
+      <a href="#" class="nav-logo magnetic" aria-label="Cafe — Inicio">
+        <span class="nav-logo-icon">☕</span>
+        <span class="nav-logo-text">Cafe</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-label="Abrir menú de navegación" aria-controls="navMenu">
+        <span class="nav-toggle-line"></span>
+        <span class="nav-toggle-line"></span>
+        <span class="nav-toggle-line"></span>
+      </button>
+
+      <ul id="navMenu" class="nav-menu" role="menubar" aria-label="Menú principal">
+        <li role="none"><a href="#story" class="nav-link" role="menuitem">Nuestra Historia</a></li>
+        <li role="none"><a href="#menu" class="nav-link" role="menuitem">Menú</a></li>
+        <li role="none"><a href="#gallery" class="nav-link" role="menuitem">Galería</a></li>
+        <li role="none"><a href="#testimonials" class="nav-link" role="menuitem">Reseñas</a></li>
+        <li role="none"><a href="#contact" class="nav-link" role="menuitem">Contacto</a></li>
+        <li role="none"><a href="#reserva" class="btn btn--primary nav-cta magnetic" role="menuitem">Reserva tu mesa</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="hero" aria-label="Hero">
+      <div class="hero-bg">
+      <img src="assets/hero-coffee.jpg" alt="" aria-hidden="true" class="hero-bg-img" />
+    </div>
+      <div class="hero-content container">
+        <h1 class="hero-eyebrow reveal" aria-label="Desde 2015">Desde 2015</h1>
+        <h2 class="hero-title split-text" aria-label="El arte del café artesanal">El arte del café artesanal</h2>
+        <p class="hero-desc reveal">
+          <span id="typed"></span><span class="cursor" aria-hidden="true">|</span>
+        </p>
+        <div class="hero-actions reveal">
+          <a href="#menu" class="btn btn--primary magnetic">Descubre nuestro menú</a>
+          <a href="#story" class="btn btn--ghost magnetic">Nuestra historia</a>
+        </div>
+      </div>
+      <div class="hero-scroll-indicator" aria-hidden="true">
+        <span class="scroll-text">Descubre</span>
+        <svg width="20" height="30" viewBox="0 0 20 30" fill="none">
+          <rect x="1" y="1" width="18" height="28" rx="9" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="10" cy="10" r="2.5" fill="currentColor" class="scroll-dot"/>
+        </svg>
+      </div>
+    </section>
+
+    <section id="story" class="section story" aria-labelledby="story-title">
+      <div class="container">
+        <div class="story-grid">
+          <div class="story-image reveal">
+            <div class="story-image-frame">
+              <div class="story-image-placeholder">
+                <img src="assets/coffee-shop.jpg" alt="Interior de nuestra cafetería artesanal" loading="lazy" width="800" height="1000" decoding="async" class="story-image-real" />
+              </div>
+            </div>
+          </div>
+          <div class="story-text">
+            <span class="section-label reveal">Nuestra Historia</span>
+            <h2 id="story-title" class="section-title reveal">De la <em>semilla</em> a tu <em>taza</em></h2>
+            <p class="reveal">Nacimos en 2015 con una idea simple: el mejor café es el que se hace con paciencia, con mimo, con respeto por el grano y por quien lo cultiva. Viajamos a las fincas, elegimos los mejores lotes y los tostamos en lotes pequeños para que cada taza cuente una historia.</p>
+            <p class="reveal">Hoy seguimos siendo los mismos apasionados de siempre. Nuestro pequeño tostadero en el corazón de la ciudad es testigo de más de 200 micro-lotes al año, cada uno con su personalidad única.</p>
+            <div class="story-stats reveal">
+              <div class="stat">
+                <span class="stat-num" data-count="10">0</span>
+                <span class="stat-label">Años de historia</span>
+              </div>
+              <div class="stat">
+                <span class="stat-num" data-count="200">0</span>
+                <span class="stat-label">Micro-lotes al año</span>
+              </div>
+              <div class="stat">
+                <span class="stat-num" data-count="15">0</span>
+                <span class="stat-label">Países de origen</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="section menu" aria-labelledby="menu-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Nuestro Menú</span>
+          <h2 id="menu-title" class="section-title">Hecho a <em>mano</em>, con <em>alma</em></h2>
+          <p class="section-desc">Cada bebida es una obra de arte. De la mano de nuestros baristas, transformamos granos de especialidad en experiencias inolvidables.</p>
+          <div class="section-ornament" aria-hidden="true">✦ ✦ ✦</div>
+        </div>
+
+        <div class="menu-grid">
+          <article class="menu-card card spotlight reveal" aria-label="Espresso DOBLE">
+            <div class="menu-icon">☕</div>
+            <h3 class="menu-name">Espresso DOBLE</h3>
+            <p class="menu-desc">30ml de pura esencia. Nuestro blend de Etiopía y Colombia.</p>
+            <span class="menu-price">$4.50</span>
+          </article>
+          <article class="menu-card card spotlight reveal" aria-label="CORTADO">
+            <div class="menu-icon">🥛</div>
+            <h3 class="menu-name">Cortado</h3>
+            <p class="menu-desc">Doble espresso con un toque de leche cremosa al vapor.</p>
+            <span class="menu-price">$5.00</span>
+          </article>
+          <article class="menu-card card spotlight reveal" aria-label="FILTER V60">
+            <div class="menu-icon">⚗️</div>
+            <h3 class="menu-name">Filter V60</h3>
+            <p class="menu-desc">Método lento por goteo. Notas florales y cítricas de Kenia.</p>
+            <span class="menu-price">$6.50</span>
+          </article>
+          <article class="menu-card card spotlight reveal" aria-label="FLAT WHITE">
+            <div class="menu-icon">🌊</div>
+            <h3 class="menu-name">Flat White</h3>
+            <p class="menu-desc">Doble ristretto con microespuma aterciopelada.</p>
+            <span class="menu-price">$5.50</span>
+          </article>
+          <article class="menu-card card spotlight reveal" aria-label="AERO PRESS">
+            <div class="menu-icon">🌀</div>
+            <h3 class="menu-name">AeroPress</h3>
+            <p class="menu-desc">Presión y velocidad. Cuerpo limpio, sabor intenso.</p>
+            <span class="menu-price">$6.00</span>
+          </article>
+          <article class="menu-card card spotlight reveal" aria-label="COLD BREW">
+            <div class="menu-icon">🧊</div>
+            <h3 class="menu-name">Cold Brew</h3>
+            <p class="menu-desc">Extracción en frío 20h. Suave, dulce y refrescante.</p>
+            <span class="menu-price">$5.50</span>
+          </article>
+          <article class="menu-card card spotlight reveal" aria-label="PASTELERÍA">
+            <div class="menu-icon">🥐</div>
+            <h3 class="menu-name">Pastelería</h3>
+            <p class="menu-desc">Croissants artesanales, brownies y cookies horneadas cada mañana.</p>
+            <span class="menu-price">$4.00</span>
+          </article>
+          <article class="menu-card card menu-card--featured spotlight reveal" aria-label="CAFÉ DE ORIGEN">
+            <div class="menu-icon">🏆</div>
+            <h3 class="menu-name">Café de Origen</h3>
+            <p class="menu-desc">Lote limitado. Pregunta a tu barista por el microlote del mes.</p>
+            <span class="menu-price">$8.00</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Nuestro Espacio</span>
+          <h2 id="gallery-title" class="section-title">Un lugar para quedarse</h2>
+          <p class="section-desc">Cada rincón está pensado para que te sientas como en casa. Luz cálida, madera noble y el aroma del mejor café.</p>
+        </div>
+      </div>
+
+      <div class="gallery-marquee marquee" aria-label="Galería de imágenes">
+        <div class="marquee-track">
+          <div class="gallery-item"><img src="assets/latte-art.jpg" alt="" aria-hidden="true" loading="lazy" /></div>
+          <div class="gallery-item"><img src="assets/pour-over.jpg" alt="" aria-hidden="true" loading="lazy" /></div>
+          <div class="gallery-item"><img src="assets/coffee-beans.jpg" alt="" aria-hidden="true" loading="lazy" /></div>
+          <div class="gallery-item"><img src="assets/coffee-cup-cream.jpg" alt="" aria-hidden="true" loading="lazy" /></div>
+          <div class="gallery-item"><img src="assets/barista.jpg" alt="" aria-hidden="true" loading="lazy" /></div>
+          <div class="gallery-item"><img src="assets/cafe-interior.jpg" alt="" aria-hidden="true" loading="lazy" /></div>
+          <div class="gallery-item"><img src="assets/latte-art.jpg" alt="" aria-hidden="true" loading="lazy" /></div>
+          <div class="gallery-item"><img src="assets/pour-over.jpg" alt="" aria-hidden="true" loading="lazy" /></div>
+          <div class="gallery-item"><img src="assets/coffee-beans.jpg" alt="" aria-hidden="true" loading="lazy" /></div>
+          <div class="gallery-item"><img src="assets/coffee-cup-cream.jpg" alt="" aria-hidden="true" loading="lazy" /></div>
+          <div class="gallery-item"><img src="assets/barista.jpg" alt="" aria-hidden="true" loading="lazy" /></div>
+          <div class="gallery-item"><img src="assets/cafe-interior.jpg" alt="" aria-hidden="true" loading="lazy" /></div>
+        </div>
+      </div>
+
+      <div class="gallery-grid container">
+        <div class="gallery-card gallery-card--lg reveal" style="background-image: url('assets/barista.jpg')">
+          <div class="gallery-card-overlay">
+            <span>Nuestra barra de especialidad</span>
+          </div>
+        </div>
+        <div class="gallery-card reveal" style="background-image: url('assets/latte-art.jpg')">
+          <div class="gallery-card-overlay">
+            <span>Arte latte artesanal</span>
+          </div>
+        </div>
+        <div class="gallery-card reveal" style="background-image: url('assets/pour-over.jpg')">
+          <div class="gallery-card-overlay">
+            <span>Métodos de extracción</span>
+          </div>
+        </div>
+        <div class="gallery-card reveal" style="background-image: url('assets/coffee-beans.jpg')">
+          <div class="gallery-card-overlay">
+            <span>Granos de especialidad</span>
+          </div>
+        </div>
+        <div class="gallery-card gallery-card--lg reveal" style="background-image: url('assets/cafe-interior.jpg')">
+          <div class="gallery-card-overlay">
+            <span>Nuestro espacio acogedor</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="section testimonials" aria-labelledby="testimonials-title" aria-label="Reseñas de clientes">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Reseñas</span>
+          <h2 id="testimonials-title" class="section-title">Lo que dicen de nosotros</h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <blockquote class="testimonial-card card spotlight reveal" aria-label="Reseña de Ana García">
+            <div class="testimonial-stars" aria-label="5 estrellas">★★★★★</div>
+            <p class="testimonial-text">"El mejor flat white que he probado fuera de Melbourne. El ambiente es increíble, perfecto para trabajar o leer."</p>
+            <footer class="testimonial-author">
+              <div class="testimonial-avatar">AG</div>
+              <div>
+                <cite class="testimonial-name">Ana García</cite>
+                <span class="testimonial-role">Diseñadora UX</span>
+              </div>
+            </footer>
+          </blockquote>
+          <blockquote class="testimonial-card card spotlight reveal" aria-label="Reseña de Carlos Mendoza">
+            <div class="testimonial-stars" aria-label="5 estrellas">★★★★★</div>
+            <p class="testimonial-text">"Cada visita es una experiencia. El equipo sabe exactamente qué recomendar según tu paladar. Los croissants son de otro mundo."</p>
+            <footer class="testimonial-author">
+              <div class="testimonial-avatar">CM</div>
+              <div>
+                <cite class="testimonial-name">Carlos Mendoza</cite>
+                <span class="testimonial-role">Chef</span>
+              </div>
+            </footer>
+          </blockquote>
+          <blockquote class="testimonial-card card spotlight reveal" aria-label="Reseña de Laura Pérez">
+            <div class="testimonial-stars" aria-label="5 estrellas">★★★★★</div>
+            <p class="testimonial-text">"Descubrí el café de especialidad aquí y no he vuelto a mirar atrás. El V60 de Kenia es simplemente poesía líquida."</p>
+            <footer class="testimonial-author">
+              <div class="testimonial-avatar">LP</div>
+              <div>
+                <cite class="testimonial-name">Laura Pérez</cite>
+                <span class="testimonial-role">Periodista gastronómica</span>
+              </div>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info">
+            <span class="section-label reveal">Contacto</span>
+            <h2 id="contact-title" class="section-title reveal">Te esperamos</h2>
+            <p class="reveal">Ven a conocernos. El café es mejor cuando se comparte.</p>
+
+            <div class="contact-details reveal">
+              <div class="contact-item">
+                <span class="contact-icon" aria-hidden="true">📍</span>
+                <div>
+                  <strong>Dirección</strong>
+                  <span>Calle del Café 42, Centro</span>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-icon" aria-hidden="true">🕐</span>
+                <div>
+                  <strong>Horario</strong>
+                  <span>Lun–Sáb: 7:00 – 21:00<br/>Dom: 9:00 – 18:00</span>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-icon" aria-hidden="true">📞</span>
+                <div>
+                  <strong>Teléfono</strong>
+                  <a href="tel:+525512345678" class="contact-link">+52 55 1234 5678</a>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-icon" aria-hidden="true">✉️</span>
+                <div>
+                  <strong>Email</strong>
+                  <a href="mailto:hola@cafe.mx" class="contact-link">hola@cafe.mx</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-social reveal">
+              <a href="#" class="social-link magnetic" aria-label="Instagram" target="_blank" rel="noopener">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor"/></svg>
+              </a>
+              <a href="#" class="social-link magnetic" aria-label="Twitter/X" target="_blank" rel="noopener">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              </a>
+              <a href="#" class="social-link magnetic" aria-label="Facebook" target="_blank" rel="noopener">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div id="reserva" class="contact-form reveal">
+            <h3 class="contact-form-title">Reserva tu mesa</h3>
+            <form action="#" method="post" id="reservationForm" novalidate>
+              <div class="form-group">
+                <label for="name" class="form-label">Nombre</label>
+                <input type="text" id="name" name="name" class="form-input" required autocomplete="name" placeholder="Tu nombre" />
+              </div>
+              <div class="form-group">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" id="email" name="email" class="form-input" required autocomplete="email" placeholder="tu@email.com" />
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="date" class="form-label">Fecha</label>
+                  <input type="date" id="date" name="date" class="form-input" required />
+                </div>
+                <div class="form-group">
+                  <label for="time" class="form-label">Hora</label>
+                  <input type="time" id="time" name="time" class="form-input" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="guests" class="form-label">Comensales</label>
+                <select id="guests" name="guests" class="form-input" required>
+                  <option value="">Selecciona</option>
+                  <option value="1">1 persona</option>
+                  <option value="2">2 personas</option>
+                  <option value="3">3 personas</option>
+                  <option value="4">4 personas</option>
+                  <option value="5">5 personas</option>
+                  <option value="6">6+ personas</option>
+                </select>
+              </div>
+              <button type="submit" class="btn btn--primary btn--full magnetic">Reservar ahora</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <button id="scrollTop" class="scroll-top magnetic" aria-label="Volver al inicio" title="Volver al inicio">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="footer-logo">☕ Cafe</span>
+          <p class="footer-desc">Café artesanal de especialidad desde 2015. Cada taza cuenta una historia.</p>
+        </div>
+        <div class="footer-links">
+          <h4 class="footer-heading">Horario</h4>
+          <ul class="footer-list">
+            <li>Lun–Sáb: 7:00 – 21:00</li>
+            <li>Dom: 9:00 – 18:00</li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4 class="footer-heading">Enlaces</h4>
+          <ul class="footer-list">
+            <li><a href="#story">Nuestra Historia</a></li>
+            <li><a href="#menu">Menú</a></li>
+            <li><a href="#contact">Contacto</a></li>
+            <li><a href="#reserva">Reservas</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4 class="footer-heading">Legal</h4>
+          <ul class="footer-list">
+            <li><a href="#">Aviso de Privacidad</a></li>
+            <li><a href="#">Términos y Condiciones</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Cafe. Hecho con amor y café de especialidad.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900">
+  <defs>
+    <radialGradient id="glow1" cx="20%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#d97706" stop-opacity="0.12"/>
+      <stop offset="50%" stop-color="#b45309" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#0d0a08" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="80%" cy="70%" r="50%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.08"/>
+      <stop offset="60%" stop-color="#d97706" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#0d0a08" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow3" cx="50%" cy="50%" r="40%">
+      <stop offset="0%" stop-color="#d97706" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0d0a08" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0d0a08" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#d97706" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#0d0a08" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="lineGradV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d0a08" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#d97706" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#0d0a08" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Dark background -->
+  <rect width="1440" height="900" fill="#0d0a08"/>
+
+  <!-- Warm ambient glows -->
+  <rect width="1440" height="900" fill="url(#glow1)"/>
+  <rect width="1440" height="900" fill="url(#glow2)"/>
+
+  <!-- Large organic circles -->
+  <circle cx="300" cy="200" r="300" fill="none" stroke="#d97706" stroke-width="0.8" stroke-opacity="0.08"/>
+  <circle cx="300" cy="200" r="380" fill="none" stroke="#d97706" stroke-width="0.5" stroke-opacity="0.05"/>
+
+  <circle cx="1150" cy="650" r="250" fill="none" stroke="#d97706" stroke-width="0.8" stroke-opacity="0.08"/>
+  <circle cx="1150" cy="650" r="330" fill="none" stroke="#d97706" stroke-width="0.5" stroke-opacity="0.05"/>
+
+  <circle cx="720" cy="450" r="400" fill="url(#glow3)"/>
+  <circle cx="720" cy="450" r="350" fill="none" stroke="#d97706" stroke-width="0.6" stroke-opacity="0.04"/>
+
+  <!-- Abstract organic curves -->
+  <path d="M0,100 Q200,60 400,150 Q600,240 800,180 Q1000,120 1200,200 Q1350,260 1440,220"
+        fill="none" stroke="url(#lineGrad)" stroke-width="1" stroke-opacity="0.12"/>
+  <path d="M0,300 Q250,250 500,350 Q750,450 1000,380 Q1250,310 1440,400"
+        fill="none" stroke="url(#lineGrad)" stroke-width="1" stroke-opacity="0.08"/>
+  <path d="M0,600 Q300,550 600,650 Q900,750 1200,680 Q1350,640 1440,700"
+        fill="none" stroke="url(#lineGrad)" stroke-width="0.8" stroke-opacity="0.07"/>
+
+  <!-- Vertical subtle lines -->
+  <line x1="200" y1="0" x2="200" y2="900" stroke="url(#lineGradV)" stroke-width="0.5" stroke-opacity="0.06"/>
+  <line x1="500" y1="0" x2="500" y2="900" stroke="url(#lineGradV)" stroke-width="0.5" stroke-opacity="0.04"/>
+  <line x1="800" y1="0" x2="800" y2="900" stroke="url(#lineGradV)" stroke-width="0.5" stroke-opacity="0.05"/>
+  <line x1="1100" y1="0" x2="1100" y2="900" stroke="url(#lineGradV)" stroke-width="0.5" stroke-opacity="0.04"/>
+  <line x1="1300" y1="0" x2="1300" y2="900" stroke="url(#lineGradV)" stroke-width="0.5" stroke-opacity="0.03"/>
+
+  <!-- Coffee ring shapes -->
+  <g transform="translate(150,650)" opacity="0.06">
+    <circle cx="0" cy="0" r="45" fill="none" stroke="#d97706" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="35" fill="none" stroke="#d97706" stroke-width="1"/>
+    <circle cx="0" cy="0" r="25" fill="none" stroke="#d97706" stroke-width="0.8"/>
+  </g>
+
+  <g transform="translate(1250,250)" opacity="0.05">
+    <circle cx="0" cy="0" r="55" fill="none" stroke="#d97706" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="42" fill="none" stroke="#d97706" stroke-width="1"/>
+    <circle cx="0" cy="0" r="30" fill="none" stroke="#d97706" stroke-width="0.8"/>
+  </g>
+
+  <!-- Horizontal accent lines -->
+  <line x1="600" y1="120" x2="840" y2="120" stroke="url(#lineGrad)" stroke-width="0.8" stroke-opacity="0.06"/>
+  <line x1="650" y1="780" x2="790" y2="780" stroke="url(#lineGrad)" stroke-width="0.8" stroke-opacity="0.06"/>
+
+  <!-- Small scattered dots -->
+  <circle cx="450" cy="150" r="1.5" fill="#d97706" fill-opacity="0.08"/>
+  <circle cx="950" cy="350" r="1" fill="#d97706" fill-opacity="0.06"/>
+  <circle cx="350" cy="550" r="1.5" fill="#d97706" fill-opacity="0.07"/>
+  <circle cx="1050" cy="750" r="1" fill="#d97706" fill-opacity="0.05"/>
+  <circle cx="650" cy="250" r="1.2" fill="#d97706" fill-opacity="0.06"/>
+  <circle cx="780" cy="700" r="1.3" fill="#d97706" fill-opacity="0.05"/>
+</svg>

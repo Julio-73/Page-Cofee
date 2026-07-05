@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    <linearGradient id="bean1Grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d97706" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#b45309" stop-opacity="0.05"/>
+    </linearGradient>
+    <radialGradient id="glowGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d97706" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0d0a08" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="600" height="400" fill="#0d0a08"/>
+
+  <!-- Ambient glow -->
+  <circle cx="300" cy="200" r="250" fill="url(#glowGrad)"/>
+
+  <!-- Bean 1 - center, angled -->
+  <g transform="translate(300,200) rotate(-30)">
+    <ellipse cx="0" cy="0" rx="65" ry="30" fill="url(#bean1Grad)"/>
+    <ellipse cx="0" cy="0" rx="65" ry="30" fill="none" stroke="#f5f0e8" stroke-width="1.5" stroke-opacity="0.85"/>
+    <path d="M-10,-5 Q0,-15 10,-5" fill="none" stroke="#d97706" stroke-width="1.2" stroke-opacity="0.6"/>
+    <path d="M-20,0 Q0,-10 20,0" fill="none" stroke="#d97706" stroke-width="0.8" stroke-opacity="0.4"/>
+    <!-- Center line -->
+    <path d="M-55,0 Q-30,-8 0,0 Q30,8 55,0" fill="none" stroke="#f5f0e8" stroke-width="1" stroke-opacity="0.4"/>
+  </g>
+
+  <!-- Bean 2 - top right -->
+  <g transform="translate(430,120) rotate(45)">
+    <ellipse cx="0" cy="0" rx="55" ry="24" fill="url(#bean1Grad)"/>
+    <ellipse cx="0" cy="0" rx="55" ry="24" fill="none" stroke="#f5f0e8" stroke-width="1.3" stroke-opacity="0.7"/>
+    <path d="M-8,-4 Q0,-12 8,-4" fill="none" stroke="#d97706" stroke-width="1" stroke-opacity="0.5"/>
+    <path d="M-45,0 Q-25,-7 0,0 Q25,7 45,0" fill="none" stroke="#f5f0e8" stroke-width="0.8" stroke-opacity="0.3"/>
+  </g>
+
+  <!-- Bean 3 - bottom left -->
+  <g transform="translate(170,300) rotate(-60)">
+    <ellipse cx="0" cy="0" rx="50" ry="22" fill="url(#bean1Grad)"/>
+    <ellipse cx="0" cy="0" rx="50" ry="22" fill="none" stroke="#f5f0e8" stroke-width="1.3" stroke-opacity="0.75"/>
+    <path d="M-7,-3 Q0,-11 7,-3" fill="none" stroke="#d97706" stroke-width="1" stroke-opacity="0.5"/>
+    <path d="M-42,0 Q-20,-6 0,0 Q20,6 42,0" fill="none" stroke="#f5f0e8" stroke-width="0.8" stroke-opacity="0.3"/>
+  </g>
+
+  <!-- Bean 4 - top left -->
+  <g transform="translate(140,100) rotate(15)">
+    <ellipse cx="0" cy="0" rx="45" ry="20" fill="url(#bean1Grad)"/>
+    <ellipse cx="0" cy="0" rx="45" ry="20" fill="none" stroke="#f5f0e8" stroke-width="1.2" stroke-opacity="0.65"/>
+    <path d="M-6,-3 Q0,-10 6,-3" fill="none" stroke="#d97706" stroke-width="0.9" stroke-opacity="0.45"/>
+    <path d="M-38,0 Q-18,-5 0,0 Q18,5 38,0" fill="none" stroke="#f5f0e8" stroke-width="0.7" stroke-opacity="0.25"/>
+  </g>
+
+  <!-- Bean 5 - bottom right -->
+  <g transform="translate(470,280) rotate(-20)">
+    <ellipse cx="0" cy="0" rx="48" ry="21" fill="url(#bean1Grad)"/>
+    <ellipse cx="0" cy="0" rx="48" ry="21" fill="none" stroke="#f5f0e8" stroke-width="1.2" stroke-opacity="0.7"/>
+    <path d="M-7,-3 Q0,-11 7,-3" fill="none" stroke="#d97706" stroke-width="0.9" stroke-opacity="0.45"/>
+    <path d="M-40,0 Q-18,-5 0,0 Q18,5 40,0" fill="none" stroke="#f5f0e8" stroke-width="0.7" stroke-opacity="0.25"/>
+  </g>
+
+  <!-- Small accent dots -->
+  <circle cx="80" cy="180" r="2" fill="#d97706" fill-opacity="0.3"/>
+  <circle cx="520" cy="180" r="1.5" fill="#d97706" fill-opacity="0.25"/>
+  <circle cx="300" cy="60" r="1.5" fill="#d97706" fill-opacity="0.2"/>
+  <circle cx="300" cy="350" r="2" fill="#d97706" fill-opacity="0.25"/>
+  <circle cx="100" cy="300" r="1" fill="#d97706" fill-opacity="0.15"/>
+  <circle cx="500" cy="100" r="1" fill="#d97706" fill-opacity="0.15"/>
+
+  <!-- Decorative leaf - top -->
+  <g transform="translate(300,80) rotate(0)">
+    <path d="M0,0 Q30,-30 60,-20 Q30,-10 0,0" fill="none" stroke="#d97706" stroke-width="1" stroke-opacity="0.3"/>
+    <path d="M0,0 Q30,-10 60,-20" fill="none" stroke="#d97706" stroke-width="0.5" stroke-opacity="0.2"/>
+  </g>
+
+  <!-- Decorative leaf - bottom -->
+  <g transform="translate(250,310) rotate(180) scale(0.8)">
+    <path d="M0,0 Q30,-30 60,-20 Q30,-10 0,0" fill="none" stroke="#d97706" stroke-width="1" stroke-opacity="0.25"/>
+    <path d="M0,0 Q30,-10 60,-20" fill="none" stroke="#d97706" stroke-width="0.5" stroke-opacity="0.15"/>
+  </g>
+</svg>
